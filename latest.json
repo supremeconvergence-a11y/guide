@@ -1,1 +1,8 @@
-{"versionCode": 209, "apkUrl": "https://github.com/supremeconvergence-a11y/guide/releases/download/v19/aero-guide-cobalt-arm-v19.apk", "notes": "v19 hotfix: Guide opening restored (script revert)", "versionName": "2.0.3", "sha256": "b7028c0030d8d6062db55c170ed39f1d71f20b6412c28fbe53ca97d436d8c914", "sizeBytes": 121266902}
+{
+  "versionCode": 210,
+  "versionName": "2.0.3",
+  "apkUrl": "https://drive.google.com/uc?export=download&id=14sUOhACEdAEMcNWjKAu_54diAloVl89X",
+  "sha256": "0cafe04ff2f768d33e3ed63d358fc3df6ff3f4884a546caf85d64ed2f12014c6",
+  "sizeBytes": 80736701,
+  "notes": "v20: original player restored (VLC removed), YouTube-style bottom controls, smooth guide, compartment sources, button-only updates"
+}
